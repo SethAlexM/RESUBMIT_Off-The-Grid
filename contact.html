@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Living Off The Grid</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.gridcontainer{
+    display: grid;
+    grid-template-columns: repeat(12,143px);
+    grid-template-rows: repeat(12,76px);
+}
+
+article{
+    background-color: #BADBCE;
+    grid-column: 1/7;
+    grid-row: 3/12;
+    padding: 10px;
+}
+
+aside{
+    background-color: #287054;
+    grid-column: 7/11;
+    grid-row: 3/12;
+    padding: 15px;
+}
+
+footer{
+    font-size: large;
+    background-color: #701D0C;
+    grid-column: 1/11;
+    grid-row: 12/13;
+    text-align: center;
+    margin-top: auto;
+    margin-bottom: auto;
+    border: 3px solid #701D0C;
+}
+
+img {
+width: 30%;
+display: inline-block;
+}
+
+@media screen and (max-width: 767px) {
+.gridcontainer{
+    display: grid;
+    grid-template-columns: repeat(7,143px);
+    grid-template-rows: repeat(21,76px);
+}
+
+header {
+grid-column: 1/6;
+grid-row: 1/3;
+}
+
+nav {
+grid-column: 1/6;
+grid-row: 3/4;
+}
+
+article {
+grid-column: 1/6;
+grid-row: 3/9;
+}
+
+aside {
+grid-column: 1/6;
+grid-row: 9/20;
+}
+
+footer {
+grid-column: 1/6;
+grid-row: 19/21;
+}
+}
+
+
+</style>
+</head>
+<body>
+<div class="gridcontainer">
+<header>
+<h1>Living Off The Grid</h1>
+    <nav>
+    <a href="index.html" style="margin-left: 5px;"><h2>Home</h2></a>
+    <!-- - Basic intro content
+         - "These people are living off the grid!" examples-->
+    <a href="about.html"><h2>About</h2></a>
+    <!-- - 10 Basics for living off the land -->
+    <a href="contact.html"><h2 style="color:#C74E36">Contact</h2></a>
+    <!--  - -->
+
+    </nav>
+</header>
+<article><h1 style="font-size: xx-large; margin-left: 40%;"><em>Welcome!</em></h1>
+<p style="font-size: xx-large; padding: 25px;">Off Grid World is here to help empower your independence! We cover off grid and sustainable living topics: off grid living, alternative homes, gardening, preparedness & survival, and more! <a href="https://offgridworld.com/about/" style="text-decoration: none; color: #FF795E">Read more</a>.</p></article>
+<aside><h2 style="margin-left: 5%;">Join us on:</h2>
+    <div class="smcontainer">
+<a href="https://www.facebook.com/OffGridWorld/"><img src="facebook.png" style="left: 16%; top: 12%;"></a>
+<a href="https://www.pinterest.com/offgridworld/"><img src="pinterest.png" style="left: 21%; top: 12%"></a>
+<a href="https://www.instagram.com/offgridworld/#"><img src="instagram.png" style="left: -10%; top: 51%"></a>
+<a href="https://x.com/offgridworld"><img src="twitter.png" style="left: 16%; top: 18%"></a>
+    </div>
+</aside>
+<footer><h4>Seth Mitchell 2025</h4></footer>
+</div>
+</body>
+</html>
